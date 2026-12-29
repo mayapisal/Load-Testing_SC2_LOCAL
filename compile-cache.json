@@ -1,0 +1,116 @@
+{
+  "D:\\SOL file\\VERSION 2 SOL FILES\\contracts\\CommonTypes.sol": {
+    "jobHash": "solc-0_8_26-a7f6c7eece91b79168d0a367d23c473a4c9fac64",
+    "isolated": false,
+    "compilerType": "solc",
+    "artifactPaths": [
+      "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts\\contracts\\CommonTypes.sol\\CommonTypes.json"
+    ],
+    "buildInfoPath": "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts\\build-info\\solc-0_8_26-8a065bccc688cb539bfa1f331500515aa04401af.json",
+    "buildInfoOutputPath": "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts\\build-info\\solc-0_8_26-8a065bccc688cb539bfa1f331500515aa04401af.output.json",
+    "typeFilePath": "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts\\contracts\\CommonTypes.sol\\artifacts.d.ts",
+    "wasm": false,
+    "artifactsDirectory": "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts",
+    "emitsTypeDeclarations": true
+  },
+  "D:\\SOL file\\VERSION 2 SOL FILES\\contracts\\CrossPhaseUtilities.sol": {
+    "jobHash": "solc-0_8_26-b43e97d28f80ea4e2c6f604434b606db56b9c9a3",
+    "isolated": false,
+    "compilerType": "solc",
+    "artifactPaths": [
+      "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts\\contracts\\CrossPhaseUtilities.sol\\CrossPhaseUtilities.json",
+      "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts\\contracts\\CrossPhaseUtilities.sol\\IDemandProvider1.json",
+      "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts\\contracts\\CrossPhaseUtilities.sol\\IResourceProvider.json"
+    ],
+    "buildInfoPath": "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts\\build-info\\solc-0_8_26-8a065bccc688cb539bfa1f331500515aa04401af.json",
+    "buildInfoOutputPath": "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts\\build-info\\solc-0_8_26-8a065bccc688cb539bfa1f331500515aa04401af.output.json",
+    "typeFilePath": "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts\\contracts\\CrossPhaseUtilities.sol\\artifacts.d.ts",
+    "wasm": false,
+    "artifactsDirectory": "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts",
+    "emitsTypeDeclarations": true
+  },
+  "D:\\SOL file\\VERSION 2 SOL FILES\\contracts\\DemandProvider1.sol": {
+    "jobHash": "solc-0_8_26-2695bfd4d0cd223a8f324961bfbe5313720ac46a",
+    "isolated": false,
+    "compilerType": "solc",
+    "artifactPaths": [
+      "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts\\contracts\\DemandProvider1.sol\\DemandProvider1.json"
+    ],
+    "buildInfoPath": "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts\\build-info\\solc-0_8_26-8a065bccc688cb539bfa1f331500515aa04401af.json",
+    "buildInfoOutputPath": "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts\\build-info\\solc-0_8_26-8a065bccc688cb539bfa1f331500515aa04401af.output.json",
+    "typeFilePath": "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts\\contracts\\DemandProvider1.sol\\artifacts.d.ts",
+    "wasm": false,
+    "artifactsDirectory": "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts",
+    "emitsTypeDeclarations": true
+  },
+  "D:\\SOL file\\VERSION 2 SOL FILES\\contracts\\Mapping1.sol": {
+    "jobHash": "solc-0_8_26-ae7151595112bbbe1d7dd32207c56cbf79cd7f14",
+    "isolated": false,
+    "compilerType": "solc",
+    "artifactPaths": [
+      "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts\\contracts\\Mapping1.sol\\Mapping1.json"
+    ],
+    "buildInfoPath": "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts\\build-info\\solc-0_8_26-8a065bccc688cb539bfa1f331500515aa04401af.json",
+    "buildInfoOutputPath": "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts\\build-info\\solc-0_8_26-8a065bccc688cb539bfa1f331500515aa04401af.output.json",
+    "typeFilePath": "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts\\contracts\\Mapping1.sol\\artifacts.d.ts",
+    "wasm": false,
+    "artifactsDirectory": "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts",
+    "emitsTypeDeclarations": true
+  },
+  "D:\\SOL file\\VERSION 2 SOL FILES\\contracts\\ResourceProvider.sol": {
+    "jobHash": "solc-0_8_26-f52286c4a70fc2253cf5d7bb6bdea8e8add7af8d",
+    "isolated": false,
+    "compilerType": "solc",
+    "artifactPaths": [
+      "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts\\contracts\\ResourceProvider.sol\\ResourceProvider.json"
+    ],
+    "buildInfoPath": "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts\\build-info\\solc-0_8_26-8a065bccc688cb539bfa1f331500515aa04401af.json",
+    "buildInfoOutputPath": "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts\\build-info\\solc-0_8_26-8a065bccc688cb539bfa1f331500515aa04401af.output.json",
+    "typeFilePath": "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts\\contracts\\ResourceProvider.sol\\artifacts.d.ts",
+    "wasm": false,
+    "artifactsDirectory": "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts",
+    "emitsTypeDeclarations": true
+  },
+  "D:\\SOL file\\VERSION 2 SOL FILES\\contracts\\S_ResourceUtils.sol": {
+    "jobHash": "solc-0_8_26-29aa6cc0e533f99e5c295d23538a467d3885ebbf",
+    "isolated": false,
+    "compilerType": "solc",
+    "artifactPaths": [
+      "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts\\contracts\\S_ResourceUtils.sol\\S_ResourceUtils.json"
+    ],
+    "buildInfoPath": "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts\\build-info\\solc-0_8_26-8a065bccc688cb539bfa1f331500515aa04401af.json",
+    "buildInfoOutputPath": "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts\\build-info\\solc-0_8_26-8a065bccc688cb539bfa1f331500515aa04401af.output.json",
+    "typeFilePath": "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts\\contracts\\S_ResourceUtils.sol\\artifacts.d.ts",
+    "wasm": false,
+    "artifactsDirectory": "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts",
+    "emitsTypeDeclarations": true
+  },
+  "D:\\SOL file\\VERSION 2 SOL FILES\\contracts\\StringUtils.sol": {
+    "jobHash": "solc-0_8_26-42f9321f6072d483d12d117261f5a6757a866c05",
+    "isolated": false,
+    "compilerType": "solc",
+    "artifactPaths": [
+      "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts\\contracts\\StringUtils.sol\\StringUtils.json"
+    ],
+    "buildInfoPath": "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts\\build-info\\solc-0_8_26-8a065bccc688cb539bfa1f331500515aa04401af.json",
+    "buildInfoOutputPath": "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts\\build-info\\solc-0_8_26-8a065bccc688cb539bfa1f331500515aa04401af.output.json",
+    "typeFilePath": "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts\\contracts\\StringUtils.sol\\artifacts.d.ts",
+    "wasm": false,
+    "artifactsDirectory": "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts",
+    "emitsTypeDeclarations": true
+  },
+  "D:\\SOL file\\VERSION 2 SOL FILES\\contracts\\SupplierRegistryoz.sol": {
+    "jobHash": "solc-0_8_26-b804609cb05c874178148a744aa01d04c6b14eb6",
+    "isolated": false,
+    "compilerType": "solc",
+    "artifactPaths": [
+      "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts\\contracts\\SupplierRegistryoz.sol\\SupplierRegistryoz.json"
+    ],
+    "buildInfoPath": "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts\\build-info\\solc-0_8_26-8a065bccc688cb539bfa1f331500515aa04401af.json",
+    "buildInfoOutputPath": "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts\\build-info\\solc-0_8_26-8a065bccc688cb539bfa1f331500515aa04401af.output.json",
+    "typeFilePath": "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts\\contracts\\SupplierRegistryoz.sol\\artifacts.d.ts",
+    "wasm": false,
+    "artifactsDirectory": "D:\\SOL file\\VERSION 2 SOL FILES\\artifacts",
+    "emitsTypeDeclarations": true
+  }
+}
